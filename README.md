@@ -124,4 +124,4 @@ npm run build
 
 ## License
 
-Internal tool — Generali Group. Not for public distribution.
+Not for public distribution.
