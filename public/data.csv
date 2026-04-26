@@ -1,0 +1,600 @@
+master,slave,percentage
+Generali Group,Assicurazioni Generali,60
+Generali Group,Generali Deutschland,51
+Generali Group,Generali France,80
+Generali Group,Generali CEE,75
+Generali Group,Generali International,75
+Generali Group,Generali Ventures,70
+Assicurazioni Generali,GRE Kenya Mobility,51
+Generali Deutschland,GH Hungary Agriculture,51
+Generali France,GAM UAE Direct,100
+Generali France,GRE Ireland Investments,80
+Generali CEE,AM Slovakia Reinsurance,60
+Generali CEE,AM Hungary Marine,100
+Generali CEE,Alleanza UK Care,85
+Generali International,GH Mexico Energy,80
+Generali Ventures,Dialog UAE Energy,75
+Generali Ventures,Cosmos Hungary Solutions,90
+GRE Kenya Mobility,Cosmos Spain Casualty,60
+GRE Kenya Mobility,Cattolica Chile Direct,90
+GRE Kenya Mobility,GEB Finland Energy,70
+GH Hungary Agriculture,AM Australia Asset Mgmt,85
+GH Hungary Agriculture,AM Ireland Aviation,70
+GH Hungary Agriculture,GAM Morocco Energy,65
+GAM UAE Direct,GEB Croatia Agriculture,75
+GAM UAE Direct,AM Singapore Solutions,70
+GAM UAE Direct,Alleanza Croatia Asset Mgmt,65
+GRE Ireland Investments,GRE Vietnam Solutions,100
+GRE Ireland Investments,Alleanza Russia Digital,95
+AM Slovakia Reinsurance,Cattolica Thailand Finance,90
+AM Slovakia Reinsurance,GEB Italy Advisory,65
+AM Slovakia Reinsurance,GEB India Advisory,100
+AM Hungary Marine,GEB Slovakia Property,95
+AM Hungary Marine,AM Italy Real Estate,75
+Alleanza UK Care,Alleanza Poland Aviation,60
+Alleanza UK Care,GEB Qatar Health,65
+GH Mexico Energy,Cattolica Egypt Agriculture,75
+GH Mexico Energy,GEB USA Pension,70
+Dialog UAE Energy,GEB Sweden Broking,90
+Dialog UAE Energy,AM Serbia Health,51
+Dialog UAE Energy,Alleanza Colombia Digital,51
+Cosmos Hungary Solutions,GEB Czech Technology,70
+Cosmos Hungary Solutions,GH Ireland Investments,100
+Cosmos Spain Casualty,Alleanza Switzerland Direct,60
+Cosmos Spain Casualty,GRE Egypt Travel,90
+Cosmos Spain Casualty,Alleanza Qatar Energy,51
+Cosmos Spain Casualty,Dialog Sweden Technology,70
+Cattolica Chile Direct,Cattolica Brazil Travel,75
+Cattolica Chile Direct,GAM Russia Health,95
+GEB Finland Energy,Alleanza Poland Digital,70
+AM Australia Asset Mgmt,GRE Norway Casualty,51
+AM Australia Asset Mgmt,Cosmos Spain Travel,90
+AM Ireland Aviation,GAM Denmark Care,65
+AM Ireland Aviation,GH Netherlands Life,95
+AM Ireland Aviation,GEB Poland Trust,95
+GAM Morocco Energy,Alleanza Poland Investments,100
+GAM Morocco Energy,GH Czech Real Estate,70
+GEB Croatia Agriculture,GH Peru Energy,100
+AM Singapore Solutions,AM UK Construction,70
+AM Singapore Solutions,Cosmos UK Energy,90
+AM Singapore Solutions,GAM Slovenia Digital,100
+Alleanza Croatia Asset Mgmt,AM Czech Analytics,60
+GRE Vietnam Solutions,GEB Estonia Cyber,75
+GRE Vietnam Solutions,Generali Peru Care,95
+Alleanza Russia Digital,Cosmos Egypt Property,60
+Alleanza Russia Digital,GH Romania Capital,70
+Alleanza Russia Digital,Cosmos UAE Energy,95
+Cattolica Thailand Finance,GRE UK Technology,75
+Cattolica Thailand Finance,Cattolica France Reinsurance,75
+Cattolica Thailand Finance,GEB Spain Solutions,51
+Cattolica Thailand Finance,Cattolica Serbia Construction,95
+GEB Italy Advisory,Cattolica Australia Agriculture,85
+GEB India Advisory,Generali France Reinsurance,80
+GEB India Advisory,GEB Belgium Services,85
+GEB Slovakia Property,GRE Switzerland Analytics,51
+GEB Slovakia Property,Dialog Portugal Finance,75
+AM Italy Real Estate,GAM Vietnam Asset Mgmt,70
+AM Italy Real Estate,Dialog Netherlands Capital,70
+Alleanza Poland Aviation,Cosmos Egypt Marine,60
+GEB Qatar Health,AM Latvia Ventures,51
+GEB Qatar Health,Generali Serbia Capital,60
+GEB Qatar Health,AM Chile Construction,85
+Cattolica Egypt Agriculture,GRE Finland Asset Mgmt,51
+GEB USA Pension,AM Estonia Energy,100
+GEB USA Pension,GEB Slovenia Capital,75
+GEB Sweden Broking,GEB Slovenia Auto,65
+GEB Sweden Broking,Cattolica Netherlands Travel,100
+GEB Sweden Broking,Generali Argentina Agriculture,75
+GEB Sweden Broking,GH Greece Reinsurance,100
+AM Serbia Health,Dialog Russia Energy,95
+AM Serbia Health,Cattolica China Innovation,60
+AM Serbia Health,Alleanza Greece Services,70
+Alleanza Colombia Digital,Dialog Austria Asset Mgmt,90
+Alleanza Colombia Digital,GH Peru Finance,70
+Alleanza Colombia Digital,Cattolica UAE Pension,51
+GEB Czech Technology,GEB Thailand Property,90
+GH Ireland Investments,GAM Mexico Health,65
+Alleanza Switzerland Direct,GAM Egypt Services,100
+Alleanza Switzerland Direct,GAM Philippines Care,65
+Alleanza Switzerland Direct,Cosmos Singapore Pension,95
+Alleanza Switzerland Direct,Cosmos Japan Real Estate,70
+GRE Egypt Travel,Alleanza Lithuania Agriculture,65
+GRE Egypt Travel,Cattolica Slovakia Construction,70
+GRE Egypt Travel,GEB Czech Marine,90
+Alleanza Qatar Energy,GRE Poland Travel,100
+Alleanza Qatar Energy,GH Nigeria Reinsurance,85
+Alleanza Qatar Energy,Cosmos China Marine,85
+Alleanza Qatar Energy,GEB Canada Care,100
+Dialog Sweden Technology,GAM Japan Travel,51
+Dialog Sweden Technology,GRE Finland Energy,65
+Cattolica Brazil Travel,GH Croatia Solutions,100
+Cattolica Brazil Travel,GRE Egypt Energy,65
+Cattolica Brazil Travel,GRE Russia Auto,80
+Cattolica Brazil Travel,GRE Belgium Marine,75
+GAM Russia Health,Generali UK Ventures,80
+GAM Russia Health,Generali Austria Platform,51
+GAM Russia Health,GH Switzerland Life,65
+GAM Russia Health,Alleanza Switzerland Energy,100
+Alleanza Poland Digital,GH Russia Analytics,100
+Alleanza Poland Digital,Cosmos Singapore Analytics,60
+GRE Norway Casualty,GRE Bulgaria Solutions,70
+Cosmos Spain Travel,Cosmos Colombia Technology,100
+GAM Denmark Care,GEB Vietnam Services,85
+GH Netherlands Life,GAM Czech Finance,60
+GH Netherlands Life,Cattolica Denmark Broking,85
+GH Netherlands Life,GH Portugal Advisory,95
+GEB Poland Trust,GH Russia Construction,75
+GEB Poland Trust,Cosmos Slovenia Technology,90
+GEB Poland Trust,GRE Switzerland Platform,80
+GEB Poland Trust,Cattolica Germany Marine,90
+Alleanza Poland Investments,GEB Latvia Capital,51
+Alleanza Poland Investments,GAM USA Finance,95
+GH Czech Real Estate,GAM Nigeria Construction,90
+GH Czech Real Estate,Dialog Vietnam Auto,85
+GH Peru Energy,GEB Bulgaria Ventures,80
+GH Peru Energy,GAM Denmark Services,75
+AM UK Construction,Dialog UK Construction,80
+AM UK Construction,Cattolica Serbia Innovation,70
+AM UK Construction,GH Belgium Ventures,75
+Cosmos UK Energy,AM Australia Casualty,65
+GAM Slovenia Digital,Generali Italy Asset Mgmt,95
+GAM Slovenia Digital,Alleanza Greece Trust,51
+GAM Slovenia Digital,GAM Argentina Cyber,80
+AM Czech Analytics,Alleanza Poland Cyber,60
+AM Czech Analytics,Generali Sweden Aviation,65
+GEB Estonia Cyber,Alleanza Indonesia Pension,95
+GEB Estonia Cyber,GH Malaysia Aviation,70
+Generali Peru Care,Cosmos Turkey Finance,100
+Generali Peru Care,Alleanza Peru Construction,70
+Generali Peru Care,Alleanza South Africa Energy,65
+Generali Peru Care,Cattolica Switzerland Health,51
+Cosmos Egypt Property,Dialog Turkey Asset Mgmt,75
+Cosmos Egypt Property,Alleanza UAE Cyber,70
+Cosmos Egypt Property,Dialog UK Platform,85
+Cosmos Egypt Property,Cattolica Serbia Advisory,60
+GH Romania Capital,Cosmos Spain Mobility,90
+Cosmos UAE Energy,GEB Russia Advisory,95
+GRE UK Technology,GRE Turkey Life,80
+GRE UK Technology,Dialog Chile Health,100
+GRE UK Technology,Cosmos Colombia Platform,100
+GRE UK Technology,GAM France Ventures,75
+Cattolica France Reinsurance,Alleanza Colombia Cyber,90
+Cattolica France Reinsurance,Alleanza Latvia Marine,65
+GEB Spain Solutions,GEB Norway Finance,51
+GEB Spain Solutions,AM Russia Auto,60
+GEB Spain Solutions,Generali Thailand Agriculture,95
+Cattolica Serbia Construction,AM Norway Agriculture,100
+Cattolica Serbia Construction,Generali Malaysia Cyber,70
+Cattolica Serbia Construction,GAM Ireland Broking,60
+Cattolica Serbia Construction,Cattolica Germany Direct,75
+Cattolica Australia Agriculture,Alleanza Mexico Casualty,90
+Generali France Reinsurance,GEB Morocco Capital,75
+GEB Belgium Services,Dialog Australia Cyber,90
+GEB Belgium Services,GH Mexico Casualty,95
+GEB Belgium Services,GRE Singapore Advisory,80
+GEB Belgium Services,Cosmos Vietnam Advisory,100
+GRE Switzerland Analytics,AM Slovakia Cyber,80
+GRE Switzerland Analytics,Dialog Mexico Fund,70
+GRE Switzerland Analytics,GRE Argentina Reinsurance,51
+GRE Switzerland Analytics,GRE Slovenia Solutions,65
+Dialog Portugal Finance,AM France Aviation,60
+Dialog Portugal Finance,GAM Canada Agriculture,51
+Dialog Portugal Finance,Cattolica Qatar Energy,60
+Dialog Portugal Finance,Alleanza China Finance,80
+GAM Vietnam Asset Mgmt,GEB Slovenia Broking,51
+GAM Vietnam Asset Mgmt,Cosmos Peru Energy,70
+GAM Vietnam Asset Mgmt,Alleanza Singapore Health,90
+GAM Vietnam Asset Mgmt,AM Spain Digital,51
+Dialog Netherlands Capital,Dialog Latvia Property,95
+Dialog Netherlands Capital,Cattolica Norway Analytics,60
+Dialog Netherlands Capital,GAM Peru Direct,100
+Cosmos Egypt Marine,GAM Austria Auto,75
+Cosmos Egypt Marine,GAM Egypt Reinsurance,75
+AM Latvia Ventures,GH Czech Marine,75
+AM Latvia Ventures,Cosmos South Africa Broking,70
+Generali Serbia Capital,GRE Canada Casualty,100
+Generali Serbia Capital,Generali Latvia Advisory,85
+Generali Serbia Capital,Generali Ireland Energy,100
+Generali Serbia Capital,Dialog Singapore Auto,100
+AM Chile Construction,Cattolica Austria Platform,60
+AM Chile Construction,Generali South Africa Trust,100
+AM Chile Construction,AM Estonia Capital,85
+GRE Finland Asset Mgmt,AM Netherlands Agriculture,95
+GRE Finland Asset Mgmt,GAM India Advisory,75
+AM Estonia Energy,Cattolica Indonesia Health,70
+AM Estonia Energy,AM Kenya Care,60
+AM Estonia Energy,GEB Vietnam Auto,60
+GEB Slovenia Capital,GRE Estonia Mobility,80
+GEB Slovenia Capital,AM Romania Ventures,100
+GEB Slovenia Capital,Cosmos Austria Broking,85
+GEB Slovenia Capital,Cosmos Serbia Life,90
+GEB Slovenia Auto,Cattolica Romania Agriculture,85
+Cattolica Netherlands Travel,GRE Estonia Care,100
+Cattolica Netherlands Travel,Alleanza Singapore Platform,90
+Cattolica Netherlands Travel,Generali Peru Auto,80
+Cattolica Netherlands Travel,AM Belgium Casualty,60
+Generali Argentina Agriculture,GRE Brazil Digital,75
+Generali Argentina Agriculture,Alleanza Netherlands Broking,70
+Generali Argentina Agriculture,AM Morocco Digital,70
+GH Greece Reinsurance,Dialog Vietnam Ventures,100
+GH Greece Reinsurance,GH Belgium Investments,51
+Dialog Russia Energy,Cosmos Canada Care,65
+Dialog Russia Energy,AM Serbia Asset Mgmt,70
+Dialog Russia Energy,Cosmos Colombia Property,51
+Cattolica China Innovation,GEB China Marine,100
+Cattolica China Innovation,GH Romania Casualty,51
+Alleanza Greece Services,GRE Russia Trust,85
+Alleanza Greece Services,GAM Kenya Construction,60
+Alleanza Greece Services,Alleanza Hungary Property,65
+Dialog Austria Asset Mgmt,GRE Peru Services,100
+Dialog Austria Asset Mgmt,GH USA Agriculture,85
+Dialog Austria Asset Mgmt,Dialog Romania Ventures,85
+GH Peru Finance,GRE Austria Cyber,85
+GH Peru Finance,AM Qatar Travel,75
+GH Peru Finance,Alleanza Estonia Broking,60
+GH Peru Finance,Alleanza Australia Travel,80
+Cattolica UAE Pension,GEB Mexico Agriculture,80
+Cattolica UAE Pension,GRE Egypt Marine,51
+GEB Thailand Property,GH Chile Health,95
+GEB Thailand Property,Dialog Belgium Cyber,60
+GEB Thailand Property,GH Latvia Capital,70
+GAM Mexico Health,GH Canada Mobility,95
+GAM Mexico Health,Cosmos Germany Innovation,51
+GAM Mexico Health,Cosmos Portugal Reinsurance,80
+GAM Mexico Health,GH Latvia Property,85
+GAM Egypt Services,GEB Slovakia Technology,70
+GAM Philippines Care,AM Norway Property,75
+GAM Philippines Care,GH Qatar Aviation,60
+GAM Philippines Care,GH Poland Reinsurance,51
+GAM Philippines Care,GRE Kenya Cyber,90
+Cosmos Singapore Pension,GEB Norway Reinsurance,60
+Cosmos Singapore Pension,GH Latvia Auto,90
+Cosmos Singapore Pension,GH USA Finance,51
+Cosmos Singapore Pension,Cattolica Italy Casualty,75
+Cosmos Japan Real Estate,GRE Slovenia Cyber,65
+Cosmos Japan Real Estate,Dialog Croatia Construction,95
+Cosmos Japan Real Estate,GRE Mexico Technology,51
+Alleanza Lithuania Agriculture,AM Germany Health,100
+Alleanza Lithuania Agriculture,Cosmos Denmark Solutions,60
+Alleanza Lithuania Agriculture,Cattolica Sweden Marine,100
+Alleanza Lithuania Agriculture,GRE Russia Technology,60
+Cattolica Slovakia Construction,Cattolica Singapore Marine,60
+Cattolica Slovakia Construction,AM India Direct,80
+GEB Czech Marine,Dialog Switzerland Auto,65
+GEB Czech Marine,Alleanza Chile Reinsurance,65
+GRE Poland Travel,GH Russia Broking,100
+GRE Poland Travel,GAM Slovenia Analytics,60
+GRE Poland Travel,Cosmos China Auto,100
+GRE Poland Travel,Cosmos Poland Health,90
+GH Nigeria Reinsurance,Alleanza France Auto,60
+GH Nigeria Reinsurance,Generali Peru Ventures,90
+GH Nigeria Reinsurance,GEB Indonesia Trust,65
+GH Nigeria Reinsurance,AM Poland Reinsurance,60
+Cosmos China Marine,GAM France Cyber,95
+Cosmos China Marine,GRE USA Capital,85
+GEB Canada Care,AM Kenya Platform,60
+GEB Canada Care,GRE Lithuania Energy,75
+GEB Canada Care,Cattolica UK Mobility,80
+GAM Japan Travel,GRE Colombia Advisory,65
+GRE Finland Energy,Cattolica Bulgaria Services,95
+GH Croatia Solutions,AM Bulgaria Casualty,90
+GRE Egypt Energy,Alleanza Austria Capital,95
+GRE Egypt Energy,Generali Thailand Care,80
+GRE Russia Auto,Cattolica Chile Property,100
+GRE Russia Auto,GRE Indonesia Digital,80
+GRE Belgium Marine,Dialog Turkey Broking,95
+GRE Belgium Marine,GAM Switzerland Reinsurance,70
+Generali UK Ventures,Cosmos Kenya Broking,85
+Generali UK Ventures,GH India Direct,65
+Generali UK Ventures,AM UK Cyber,95
+Generali Austria Platform,Alleanza UAE Advisory,65
+GH Switzerland Life,Alleanza Turkey Finance,70
+GH Switzerland Life,Generali Philippines Marine,85
+GH Switzerland Life,Dialog Poland Marine,85
+Alleanza Switzerland Energy,Alleanza Estonia Marine,80
+GH Russia Analytics,Cattolica Croatia Cyber,90
+GH Russia Analytics,Cosmos Turkey Digital,70
+Cosmos Singapore Analytics,Alleanza Mexico Solutions,75
+Cosmos Singapore Analytics,Dialog Switzerland Life,85
+GRE Bulgaria Solutions,GH Czech Cyber,95
+GRE Bulgaria Solutions,Cattolica Germany Innovation,75
+GRE Bulgaria Solutions,Dialog Denmark Marine,100
+GRE Bulgaria Solutions,Alleanza Norway Energy,95
+Cosmos Colombia Technology,GEB Czech Care,51
+Cosmos Colombia Technology,AM Finland Finance,75
+Cosmos Colombia Technology,Alleanza Singapore Reinsurance,80
+GEB Vietnam Services,Cattolica Qatar Fund,51
+GEB Vietnam Services,GAM Latvia Analytics,90
+GAM Czech Finance,GAM Indonesia Construction,51
+GAM Czech Finance,Dialog Greece Reinsurance,51
+Cattolica Denmark Broking,GAM Bulgaria Care,75
+Cattolica Denmark Broking,Generali France Fund,80
+Cattolica Denmark Broking,GRE Ireland Marine,85
+GH Portugal Advisory,GAM Finland Property,90
+GH Portugal Advisory,GRE Estonia Technology,60
+GH Portugal Advisory,Cosmos Denmark Care,80
+GH Portugal Advisory,Cosmos Romania Energy,75
+GH Russia Construction,AM Chile Trust,90
+GH Russia Construction,GRE France Mobility,75
+GH Russia Construction,GRE South Africa Technology,80
+GH Russia Construction,Cattolica India Digital,100
+Cosmos Slovenia Technology,AM France Casualty,80
+Cosmos Slovenia Technology,GAM Finland Investments,80
+Cosmos Slovenia Technology,GH Estonia Health,65
+Cosmos Slovenia Technology,Cosmos USA Marine,70
+GRE Switzerland Platform,GEB Germany Finance,60
+Cattolica Germany Marine,Dialog Thailand Cyber,100
+Cattolica Germany Marine,Alleanza Greece Direct,65
+Cattolica Germany Marine,GAM Canada Property,60
+GEB Latvia Capital,GEB Egypt Health,95
+GEB Latvia Capital,Cattolica Greece Innovation,80
+GEB Latvia Capital,Cattolica India Casualty,70
+GAM USA Finance,AM Germany Aviation,90
+GAM USA Finance,Alleanza Indonesia Real Estate,75
+GAM USA Finance,GRE Sweden Care,85
+GAM USA Finance,Alleanza Philippines Fund,90
+GAM Nigeria Construction,GH Kenya Ventures,65
+GAM Nigeria Construction,Alleanza Thailand Asset Mgmt,95
+GAM Nigeria Construction,AM Slovakia Property,70
+GAM Nigeria Construction,Alleanza Latvia Advisory,75
+Dialog Vietnam Auto,GH South Africa Capital,95
+Dialog Vietnam Auto,Cattolica Hungary Investments,100
+GEB Bulgaria Ventures,Alleanza Australia Asset Mgmt,51
+GEB Bulgaria Ventures,GH Morocco Pension,85
+GEB Bulgaria Ventures,Cosmos Peru Ventures,75
+GAM Denmark Services,GAM Switzerland Advisory,60
+GAM Denmark Services,GRE Nigeria Cyber,90
+GAM Denmark Services,Cattolica Russia Aviation,80
+GAM Denmark Services,GRE UAE Marine,65
+Dialog UK Construction,Alleanza India Trust,75
+Dialog UK Construction,Generali Turkey Health,75
+Dialog UK Construction,AM Finland Investments,100
+Cattolica Serbia Innovation,GAM Netherlands Ventures,90
+Cattolica Serbia Innovation,GRE Bulgaria Health,95
+Cattolica Serbia Innovation,Generali Russia Fund,51
+GH Belgium Ventures,GAM Japan Platform,75
+GH Belgium Ventures,GRE Brazil Health,65
+GH Belgium Ventures,Generali UK Services,85
+AM Australia Casualty,Alleanza Argentina Capital,85
+Generali Italy Asset Mgmt,GH Malaysia Mobility,60
+Generali Italy Asset Mgmt,GEB Croatia Fund,80
+Generali Italy Asset Mgmt,GEB Malaysia Aviation,85
+Generali Italy Asset Mgmt,Cattolica India Life,80
+Alleanza Greece Trust,GEB USA Aviation,65
+Alleanza Greece Trust,GH Slovenia Finance,75
+Alleanza Greece Trust,GEB Colombia Agriculture,90
+Alleanza Greece Trust,AM UAE Asset Mgmt,80
+GAM Argentina Cyber,Generali Norway Innovation,100
+Alleanza Poland Cyber,GH UK Mobility,70
+Alleanza Poland Cyber,Cattolica Qatar Cyber,95
+Alleanza Poland Cyber,Cattolica South Africa Solutions,70
+Alleanza Poland Cyber,Generali France Direct,90
+Generali Sweden Aviation,Dialog Norway Construction,85
+Generali Sweden Aviation,Generali India Innovation,65
+Generali Sweden Aviation,GAM USA Marine,95
+Alleanza Indonesia Pension,AM Slovenia Ventures,95
+Alleanza Indonesia Pension,Cosmos Latvia Platform,100
+Alleanza Indonesia Pension,Cosmos China Casualty,95
+Alleanza Indonesia Pension,Cosmos Bulgaria Auto,70
+GH Malaysia Aviation,Cosmos Slovenia Agriculture,75
+GH Malaysia Aviation,AM Serbia Solutions,65
+GH Malaysia Aviation,Alleanza Greece Construction,80
+GH Malaysia Aviation,Dialog Turkey Direct,95
+Cosmos Turkey Finance,Dialog Mexico Pension,51
+Cosmos Turkey Finance,Generali Egypt Pension,60
+Cosmos Turkey Finance,Alleanza Norway Cyber,65
+Alleanza Peru Construction,GAM Mexico Trust,70
+Alleanza South Africa Energy,Alleanza Slovenia Life,100
+Alleanza South Africa Energy,Cattolica Austria Digital,85
+Alleanza South Africa Energy,GRE Australia Life,90
+Cattolica Switzerland Health,Generali Singapore Digital,75
+Cattolica Switzerland Health,Cosmos Argentina Services,90
+Dialog Turkey Asset Mgmt,Alleanza Croatia Pension,80
+Dialog Turkey Asset Mgmt,Cattolica Spain Innovation,51
+Dialog Turkey Asset Mgmt,GH Singapore Auto,70
+Dialog Turkey Asset Mgmt,GRE Portugal Solutions,95
+Alleanza UAE Cyber,Cattolica Hungary Health,65
+Alleanza UAE Cyber,Generali China Casualty,75
+Alleanza UAE Cyber,Cosmos Finland Reinsurance,80
+Dialog UK Platform,Dialog Colombia Fund,51
+Dialog UK Platform,Cattolica Egypt Auto,85
+Dialog UK Platform,Cosmos Kenya Innovation,60
+Cattolica Serbia Advisory,GAM Estonia Investments,65
+Cattolica Serbia Advisory,GEB Russia Solutions,90
+Cattolica Serbia Advisory,Dialog Malaysia Direct,100
+Cosmos Spain Mobility,AM USA Construction,60
+GEB Russia Advisory,GH Poland Direct,95
+GRE Turkey Life,GAM Spain Agriculture,60
+GRE Turkey Life,GAM Kenya Aviation,60
+Dialog Chile Health,GEB Indonesia Property,85
+Dialog Chile Health,Cosmos Russia Platform,51
+Dialog Chile Health,Dialog Sweden Life,100
+Dialog Chile Health,Alleanza Czech Marine,95
+Cosmos Colombia Platform,GRE Czech Capital,65
+GAM France Ventures,AM Thailand Solutions,85
+GAM France Ventures,Alleanza Turkey Solutions,95
+Alleanza Colombia Cyber,GRE Morocco Ventures,95
+Alleanza Colombia Cyber,Generali Croatia Asset Mgmt,75
+Alleanza Latvia Marine,Dialog Kenya Finance,70
+Alleanza Latvia Marine,Dialog Russia Auto,60
+Alleanza Latvia Marine,Dialog France Asset Mgmt,70
+Alleanza Latvia Marine,GAM Czech Life,100
+GEB Norway Finance,GEB Switzerland Pension,70
+AM Russia Auto,GH Croatia Fund,100
+Generali Thailand Agriculture,GEB Switzerland Property,70
+Generali Thailand Agriculture,GEB Norway Life,100
+Generali Thailand Agriculture,GEB Singapore Solutions,90
+AM Norway Agriculture,AM Latvia Care,85
+Generali Malaysia Cyber,GEB Canada Digital,85
+Generali Malaysia Cyber,Cosmos Norway Pension,70
+Generali Malaysia Cyber,Alleanza Lithuania Services,95
+Generali Malaysia Cyber,GH Qatar Finance,100
+GAM Ireland Broking,GH Czech Reinsurance,95
+Cattolica Germany Direct,Alleanza Italy Casualty,90
+Cattolica Germany Direct,Dialog Switzerland Solutions,95
+Alleanza Mexico Casualty,GEB Thailand Cyber,80
+Alleanza Mexico Casualty,GAM Bulgaria Agriculture,90
+Alleanza Mexico Casualty,Dialog Romania Services,80
+GEB Morocco Capital,Cattolica Norway Casualty,51
+GEB Morocco Capital,GRE UK Innovation,75
+GEB Morocco Capital,GRE Slovakia Casualty,100
+Dialog Australia Cyber,Cosmos Japan Services,90
+Dialog Australia Cyber,AM Qatar Investments,65
+GH Mexico Casualty,Generali Qatar Ventures,95
+GH Mexico Casualty,Generali France Asset Mgmt,85
+GRE Singapore Advisory,Generali Australia Investments,70
+GRE Singapore Advisory,GH India Life,100
+Cosmos Vietnam Advisory,GEB Egypt Life,95
+Cosmos Vietnam Advisory,Cosmos Norway Agriculture,95
+Cosmos Vietnam Advisory,GRE Greece Construction,65
+Cosmos Vietnam Advisory,Dialog Romania Direct,100
+AM Slovakia Cyber,GRE Philippines Reinsurance,60
+AM Slovakia Cyber,Dialog Estonia Pension,75
+AM Slovakia Cyber,Alleanza Kenya Asset Mgmt,85
+Dialog Mexico Fund,Cattolica Finland Asset Mgmt,60
+Dialog Mexico Fund,GH Japan Services,60
+Dialog Mexico Fund,Cosmos USA Trust,51
+Dialog Mexico Fund,GH Czech Ventures,51
+GRE Argentina Reinsurance,GH Canada Casualty,65
+GRE Argentina Reinsurance,Cosmos Malaysia Technology,65
+GRE Slovenia Solutions,AM Argentina Ventures,85
+GRE Slovenia Solutions,Alleanza Malaysia Innovation,95
+AM France Aviation,Alleanza Poland Casualty,80
+AM France Aviation,AM Chile Solutions,51
+AM France Aviation,GAM South Africa Cyber,70
+GAM Canada Agriculture,Alleanza Mexico Finance,100
+GAM Canada Agriculture,Cosmos Greece Technology,65
+GAM Canada Agriculture,GRE Finland Innovation,80
+Cattolica Qatar Energy,GAM Romania Auto,80
+Cattolica Qatar Energy,Alleanza Malaysia Property,65
+Cattolica Qatar Energy,GEB Denmark Agriculture,85
+Alleanza China Finance,Alleanza Germany Agriculture,100
+GEB Slovenia Broking,GRE Finland Travel,60
+GEB Slovenia Broking,GH Qatar Direct,95
+GEB Slovenia Broking,Cosmos Spain Capital,75
+Cosmos Peru Energy,Cosmos Slovakia Travel,85
+Cosmos Peru Energy,AM Bulgaria Health,75
+Cosmos Peru Energy,GAM Switzerland Pension,60
+Cosmos Peru Energy,AM Croatia Travel,100
+Alleanza Singapore Health,GH Indonesia Finance,65
+Alleanza Singapore Health,Dialog Bulgaria Construction,90
+Alleanza Singapore Health,AM Slovenia Travel,75
+Alleanza Singapore Health,AM Singapore Pension,85
+AM Spain Digital,GH Philippines Pension,95
+AM Spain Digital,GAM Portugal Innovation,70
+AM Spain Digital,GRE Turkey Technology,90
+Dialog Latvia Property,Cattolica South Africa Auto,85
+Dialog Latvia Property,GH Vietnam Cyber,90
+Cattolica Norway Analytics,GRE Brazil Innovation,95
+Cattolica Norway Analytics,GH France Ventures,60
+Cattolica Norway Analytics,Cattolica Romania Services,100
+Cattolica Norway Analytics,GRE France Platform,80
+GAM Peru Direct,Dialog Romania Auto,95
+GAM Peru Direct,Dialog Singapore Mobility,90
+GAM Peru Direct,GH Estonia Reinsurance,95
+GAM Peru Direct,GAM Slovakia Life,60
+GAM Austria Auto,AM Norway Investments,75
+GAM Austria Auto,GEB Lithuania Casualty,90
+GAM Austria Auto,GAM Latvia Cyber,80
+GAM Egypt Reinsurance,Alleanza Bulgaria Construction,51
+GH Czech Marine,Cattolica Morocco Reinsurance,70
+GH Czech Marine,AM USA Property,95
+GH Czech Marine,Cattolica Denmark Finance,65
+Cosmos South Africa Broking,Dialog Sweden Aviation,90
+Cosmos South Africa Broking,Dialog Colombia Life,70
+Cosmos South Africa Broking,GH Ireland Technology,60
+Cosmos South Africa Broking,Dialog Indonesia Fund,90
+GRE Canada Casualty,GH UK Fund,85
+Generali Latvia Advisory,GAM Colombia Marine,100
+Generali Latvia Advisory,AM Colombia Property,60
+Generali Latvia Advisory,AM Switzerland Property,65
+Generali Latvia Advisory,Cattolica India Aviation,100
+Generali Ireland Energy,GEB Denmark Energy,65
+Generali Ireland Energy,Cattolica Mexico Auto,65
+Generali Ireland Energy,Generali Slovenia Services,90
+Generali Ireland Energy,GEB Croatia Travel,95
+Dialog Singapore Auto,GAM Norway Trust,65
+Dialog Singapore Auto,Cosmos Hungary Direct,51
+Dialog Singapore Auto,Cattolica Ireland Auto,90
+Dialog Singapore Auto,GEB Argentina Care,60
+Cattolica Austria Platform,GEB Ireland Services,51
+Generali South Africa Trust,Alleanza Brazil Travel,70
+Generali South Africa Trust,AM Bulgaria Capital,60
+Generali South Africa Trust,Dialog Turkey Pension,100
+Generali South Africa Trust,GH Nigeria Construction,85
+AM Estonia Capital,Dialog Peru Casualty,51
+AM Estonia Capital,GH Argentina Auto,95
+AM Netherlands Agriculture,Generali Kenya Finance,75
+AM Netherlands Agriculture,Dialog Morocco Property,65
+GAM India Advisory,GRE Australia Energy,90
+GAM India Advisory,GRE Slovakia Finance,90
+GAM India Advisory,GRE Czech Technology,95
+Cattolica Indonesia Health,AM Nigeria Trust,100
+Cattolica Indonesia Health,GAM Italy Technology,80
+Cattolica Indonesia Health,GRE Canada Agriculture,70
+AM Kenya Care,AM Philippines Auto,75
+AM Kenya Care,AM Lithuania Trust,51
+AM Kenya Care,GAM France Reinsurance,51
+AM Kenya Care,Generali Serbia Trust,85
+GEB Vietnam Auto,Cattolica Nigeria Advisory,75
+GEB Vietnam Auto,Cattolica Hungary Fund,51
+GRE Estonia Mobility,Dialog South Africa Construction,85
+GRE Estonia Mobility,Generali Morocco Health,70
+GRE Estonia Mobility,Dialog China Aviation,95
+GRE Estonia Mobility,AM Kenya Life,60
+AM Romania Ventures,Dialog Nigeria Health,85
+AM Romania Ventures,AM Hungary Fund,75
+AM Romania Ventures,Cattolica Croatia Reinsurance,65
+AM Romania Ventures,GAM Czech Investments,80
+Cosmos Austria Broking,GAM South Africa Mobility,70
+Cosmos Austria Broking,GH Hungary Real Estate,85
+Cosmos Serbia Life,Dialog Denmark Property,75
+Cosmos Serbia Life,GH Morocco Agriculture,100
+Cosmos Serbia Life,Generali Qatar Innovation,75
+Cattolica Romania Agriculture,Cosmos USA Finance,51
+Cattolica Romania Agriculture,GRE Vietnam Broking,60
+GRE Estonia Care,AM Japan Asset Mgmt,80
+GRE Estonia Care,GRE Croatia Aviation,80
+Alleanza Singapore Platform,Alleanza Malaysia Reinsurance,51
+Alleanza Singapore Platform,Dialog Colombia Auto,51
+Generali Peru Auto,GRE Thailand Construction,60
+AM Belgium Casualty,GEB Ireland Health,70
+AM Belgium Casualty,GRE Indonesia Marine,100
+GRE Brazil Digital,Generali Bulgaria Direct,70
+Alleanza Netherlands Broking,GH Denmark Aviation,51
+AM Morocco Digital,Generali Egypt Technology,65
+AM Morocco Digital,AM Nigeria Cyber,95
+AM Morocco Digital,AM USA Analytics,65
+Dialog Vietnam Ventures,AM Qatar Digital,85
+Dialog Vietnam Ventures,GAM Ireland Real Estate,90
+Dialog Vietnam Ventures,GH India Cyber,65
+GH Belgium Investments,GH Spain Health,60
+GH Belgium Investments,Cattolica France Travel,65
+GH Belgium Investments,GRE Canada Reinsurance,70
+Cosmos Canada Care,AM Switzerland Construction,75
+Cosmos Canada Care,Alleanza Philippines Marine,95
+Cosmos Canada Care,Generali Kenya Ventures,85
+AM Serbia Asset Mgmt,AM Russia Advisory,60
+Cosmos Colombia Property,GH Italy Auto,75
+Cosmos Colombia Property,Dialog Singapore Trust,95
+Cosmos Colombia Property,Generali Malaysia Finance,70
+Cosmos Colombia Property,Generali Brazil Construction,80
+GEB China Marine,Cosmos Malaysia Innovation,60
+GH Romania Casualty,Cattolica USA Asset Mgmt,75
+GH Romania Casualty,GEB Hungary Casualty,85
+GRE Russia Trust,GEB Russia Real Estate,65
+GRE Russia Trust,GRE South Africa Asset Mgmt,65
+GRE Russia Trust,GRE Switzerland Marine,80
+GAM Kenya Construction,Dialog Turkey Health,65
+GAM Kenya Construction,Cattolica Thailand Real Estate,90
+GAM Kenya Construction,GEB Russia Health,80
+Alleanza Hungary Property,Alleanza Turkey Auto,60
+Alleanza Hungary Property,Dialog Spain Asset Mgmt,80
+GRE Peru Services,GEB Hungary Solutions,51
+GRE Peru Services,Generali Kenya Property,85
+GH USA Agriculture,Alleanza Mexico Trust,65
+GH USA Agriculture,Dialog Serbia Reinsurance,65
+GH USA Agriculture,GH Netherlands Real Estate,100
+GH USA Agriculture,Dialog UK Real Estate,90
+Dialog Romania Ventures,Alleanza Hungary Services,51
+GRE Austria Cyber,GRE Poland Aviation,85
